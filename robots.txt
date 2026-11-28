@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sumup-promo.github.io/card-reader-discount/sitemap.xml
